@@ -24,6 +24,7 @@ Developers, supply chain and traceability teams, and anyone who has to send or r
 | 4 | CBV and Master Data: Speaking the same language | 11 November 2026 | Event Data Generator, Format Converter | [PPTX](slides/openepcis-video-series-ep04-cbv-and-master-data.pptx) | [Episode-4 on Youtube](https://youtu.be/71CMkEDshP0?si=rXVyneB3RZG_Ogi8) |
 | 5 | XML or JSON? | 18 November 2026 | Event Data Generator, Format Converter | [PPTX](slides/openepcis-video-series-ep05-xml-or-json.pptx) | [Episode-5 on Youtube](https://www.youtube.com/watch?v=AXo6tbS-FKI) |
 | 6 | EPCIS Event Validation and Partner Profiles | 25 November 2026 | Event Data Viewer, Profile Checker | [PPTX](slides/openepcis-video-series-ep06-validation-and-partner-profiles.pptx) | [Episode-6 on Youtube](https://www.youtube.com/watch?v=o9pGz_A1uek) |
+| 7 | One Event, One Fingerprint | 02 December 2026 | Event Hash Generator | [PPTX](slides/openepcis-video-series-ep07-event-hash-and-duplicates.pptx) | [Episode-7 on Youtube]() |
 
 ## Tools used
 
@@ -70,6 +71,13 @@ Developers, supply chain and traceability teams, and anyone who has to send or r
 - [EPCIS Validation Service](https://github.com/openepcis/openepcis-document-validation-service)
 - [EPCIS Snippet Web](https://github.com/openepcis/openepcis-snippet-web)
 - [EPCIS Event Sentry](https://github.com/openepcis/openepcis-event-sentry)
+
+### Episode - 7: One Event, One Fingerprint, EPCIS Event Hash ID
+- [GS1 CBV documentation on EPCIS Event Hash ID]([https://tools.openepcis.io/ui/view-event-data](https://ref.gs1.org/standards/cbv/2.0.0/#page=93))
+- [OpenEPCIS Event Hash Generator documentation](https://openepcis.io/docs/event-hash-generator)
+- [OpenEPCIS Event Hash Generator tool](https://tools.openepcis.io/ui/event-hash-generator)
+- [OpenEPCIS Event Hash Generator API](https://tools-dev.openepcis.io/q/swagger-ui/index.html#/Event%20Hash%20Generator)
+- [Python implementation of Hash Generator](https://github.com/RalphTro/epcis-event-hash-generator)
 
 ## Related
 
