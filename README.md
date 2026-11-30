@@ -73,7 +73,7 @@ Developers, supply chain and traceability teams, and anyone who has to send or r
 - [EPCIS Event Sentry](https://github.com/openepcis/openepcis-event-sentry)
 
 ### Episode - 7: One Event, One Fingerprint, EPCIS Event Hash ID
-- [GS1 CBV documentation on EPCIS Event Hash ID]([https://tools.openepcis.io/ui/view-event-data](https://ref.gs1.org/standards/cbv/2.0.0/#page=93))
+- [GS1 CBV documentation on EPCIS Event Hash ID](https://ref.gs1.org/standards/cbv/2.0.0/#page=93)
 - [OpenEPCIS Event Hash Generator documentation](https://openepcis.io/docs/event-hash-generator)
 - [OpenEPCIS Event Hash Generator tool](https://tools.openepcis.io/ui/event-hash-generator)
 - [OpenEPCIS Event Hash Generator API](https://tools-dev.openepcis.io/q/swagger-ui/index.html#/Event%20Hash%20Generator)
